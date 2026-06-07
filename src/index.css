@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --metro-red: #ef4444;
+  --metro-blue: #3b82f6;
+  --metro-green: #22c55e;
+
+  --crowd-low: #22c55e;
+  --crowd-medium: #eab308;
+  --crowd-high: #f97316;
+  --crowd-critical: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+}
